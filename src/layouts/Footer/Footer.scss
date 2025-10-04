@@ -1,0 +1,21 @@
+.footer {
+  padding-block: 40px;
+  background-color: var(--color-white);
+
+  &__address {
+    margin-bottom: 40px;
+
+    &-title {
+      margin-bottom: 20px;
+      font-size: 18px;
+      font-weight: 700;
+    }
+  }
+
+  &__address-info,
+  &__copy {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+}
